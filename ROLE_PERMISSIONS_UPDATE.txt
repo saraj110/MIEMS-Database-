@@ -1,0 +1,14 @@
+Role permission update:
+
+1. Owner (role_id = 1):
+   - Can view Menu, Inventory, Reports, Orders, Dashboard.
+   - Cannot open Billing or take new orders.
+   - Dashboard hides the Billing button and Start New Order button.
+
+2. Cashier (role_id = 3):
+   - After branch login, selects active cashier.
+   - Can open Billing and place orders.
+   - Orders are saved under selected cashier employee_id.
+
+3. Reports:
+   - Employee Performance now shows only role_id = 3 cashiers.

@@ -1,0 +1,294 @@
+.root {
+    -fx-font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    -fx-background-color: linear-gradient(to bottom right, #fff7fb, #ffe9f1);
+    -fx-text-fill: #2a2430;
+}
+.brand-title {
+    -fx-font-size: 44px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #d9366f;
+}
+.screen-title {
+    -fx-font-size: 25px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #2d2330;
+}
+.subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #746876;
+}
+.primary-button {
+    -fx-background-color: linear-gradient(to right, #ff7c8d, #ef2f78);
+    -fx-text-fill: white;
+    -fx-font-weight: 800;
+    -fx-background-radius: 20;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+}
+.secondary-button, .back-button {
+    -fx-background-color: white;
+    -fx-text-fill: #d9366f;
+    -fx-border-color: #ffd1df;
+    -fx-border-radius: 18;
+    -fx-background-radius: 18;
+    -fx-font-weight: 800;
+    -fx-padding: 9 16;
+    -fx-cursor: hand;
+}
+.back-button {
+    -fx-padding: 8 18;
+}
+.card {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-background-radius: 24;
+    -fx-border-color: #ffe0ea;
+    -fx-border-radius: 24;
+    -fx-effect: dropshadow(gaussian, rgba(217,54,111,0.14), 18, 0.2, 0, 6);
+}
+.product-card {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-border-color: #ffe1eb;
+    -fx-border-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(89,43,70,0.10), 12, 0.2, 0, 4);
+}
+.product-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #342833;
+}
+.price {
+    -fx-font-size: 15px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #e73578;
+}
+.search-field {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-border-color: #ffd5e3;
+    -fx-border-radius: 20;
+    -fx-padding: 11 15;
+}
+.rounded-image {
+    -fx-effect: dropshadow(gaussian, rgba(217,54,111,0.10), 10, 0.15, 0, 3);
+}
+.table-view {
+    -fx-background-color: transparent;
+    -fx-background-radius: 18;
+    -fx-border-color: #ffe0ea;
+    -fx-border-radius: 18;
+    -fx-padding: 0;
+}
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to right, #ffd8e4, #fff0f5);
+    -fx-background-radius: 18 18 0 0;
+}
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 40px;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #493d49;
+    -fx-font-weight: 900;
+}
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: #fff0f5;
+    -fx-table-cell-border-color: #fff0f5;
+    -fx-cell-size: 42px;
+}
+.table-row-cell:odd {
+    -fx-background-color: #fffafd;
+}
+.table-row-cell:filled:selected {
+    -fx-background-color: #ffecf3;
+    -fx-text-background-color: #2d2330;
+}
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: transparent;
+}
+.tab {
+    -fx-background-radius: 16;
+    -fx-background-color: #ffffff;
+    -fx-padding: 7 16;
+}
+.tab:selected {
+    -fx-background-color: #ff7c9d;
+}
+.tab:selected .tab-label {
+    -fx-text-fill: white;
+    -fx-font-weight: 900;
+}
+.status-badge {
+    -fx-background-radius: 14;
+    -fx-padding: 5 10;
+    -fx-font-weight: 900;
+    -fx-font-size: 12px;
+}
+.status-ok {
+    -fx-background-color: #e7f8ea;
+    -fx-text-fill: #1b873f;
+}
+.status-low {
+    -fx-background-color: #fff4d9;
+    -fx-text-fill: #c78300;
+}
+.status-out {
+    -fx-background-color: #ffe1e8;
+    -fx-text-fill: #d9366f;
+}
+.nav-button {
+    -fx-pref-width: 130;
+}
+.metric-number {
+    -fx-font-size: 34px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #ef2f78;
+}
+.hero-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #d9366f;
+}
+
+
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to right, #ff94a3, #ff408b);
+    -fx-effect: dropshadow(gaussian, rgba(239,47,120,0.28), 12, 0.25, 0, 4);
+}
+.primary-button:pressed {
+    -fx-background-color: linear-gradient(to right, #ef2f78, #d91f67);
+}
+.secondary-button:hover, .back-button:hover, .nav-button:hover {
+    -fx-background-color: #ffe7f0;
+    -fx-border-color: #ff9fbe;
+    -fx-text-fill: #c81f60;
+}
+.secondary-button:pressed, .back-button:pressed, .nav-button:pressed {
+    -fx-background-color: #ffd4e4;
+}
+.search-field:focused {
+    -fx-border-color: #ff8fb2;
+    -fx-effect: dropshadow(gaussian, rgba(255,124,157,0.18), 10, 0.2, 0, 3);
+}
+.branch-button-active {
+    -fx-background-color: linear-gradient(to right, #ff7c8d, #ef2f78);
+    -fx-border-color: transparent;
+    -fx-text-fill: white;
+}
+.branch-button-active:hover {
+    -fx-background-color: linear-gradient(to right, #ff8f9d, #ff408b);
+    -fx-text-fill: white;
+}
+
+/* Redesigned Login Screen - pink Melado theme */
+.login-root {
+    -fx-background-color: linear-gradient(to bottom right, #fff2f8, #ffd8e7);
+}
+.login-background-image {
+    -fx-opacity: 0.96;
+}
+.login-image-overlay {
+    -fx-background-color: rgba(255, 239, 247, 0.40);
+}
+.login-content {
+    -fx-background-color: transparent;
+}
+.login-hero-copy {
+    -fx-padding: 28 30;
+    -fx-background-color: rgba(255,255,255,0.24);
+    -fx-background-radius: 30;
+    -fx-border-color: rgba(255,255,255,0.45);
+    -fx-border-radius: 30;
+    -fx-effect: dropshadow(gaussian, rgba(217, 54, 111, 0.22), 24, 0.25, 0, 10);
+}
+.login-badge {
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+    -fx-text-fill: white;
+    -fx-padding: 7 14;
+    -fx-background-color: linear-gradient(to right, #ff7c9d, #ef2f78);
+    -fx-background-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(239,47,120,0.18), 8, 0.2, 0, 3);
+}
+.login-hero-title {
+    -fx-font-size: 47px;
+    -fx-font-weight: 900;
+    -fx-line-spacing: -4px;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(217, 54, 111, 0.34), 8, 0.2, 0, 3);
+}
+.login-hero-text {
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #fff7fb;
+    -fx-line-spacing: 3px;
+}
+.login-feature-chip {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-background-radius: 18;
+    -fx-border-color: rgba(255, 143, 178, 0.34);
+    -fx-border-radius: 18;
+    -fx-padding: 8 13;
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #c81f60;
+}
+.login-glass-card {
+    -fx-padding: 28 28;
+    -fx-background-color: rgba(255,255,255,0.95);
+    -fx-background-radius: 26;
+    -fx-border-color: #ffd6e4;
+    -fx-border-radius: 26;
+    -fx-effect: dropshadow(gaussian, rgba(217, 54, 111, 0.20), 24, 0.24, 0, 10);
+}
+.login-title {
+    -fx-font-size: 31px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #d9366f;
+}
+.login-subtitle {
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #75616d;
+}
+.login-field {
+    -fx-background-color: #fff9fc;
+    -fx-background-radius: 22;
+    -fx-border-color: #ffd1df;
+    -fx-border-radius: 22;
+    -fx-padding: 10 15;
+    -fx-font-size: 13px;
+    -fx-text-fill: #2d2330;
+    -fx-prompt-text-fill: #aa8797;
+}
+.login-field:focused {
+    -fx-background-color: white;
+    -fx-border-color: #ff7c9d;
+    -fx-effect: dropshadow(gaussian, rgba(255,124,157,0.20), 12, 0.25, 0, 3);
+}
+.login-primary-button {
+    -fx-background-color: linear-gradient(to right, #ff7c8d, #ef2f78);
+    -fx-text-fill: white;
+    -fx-font-weight: 900;
+    -fx-font-size: 13px;
+    -fx-background-radius: 24;
+    -fx-padding: 11 18;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(239,47,120,0.27), 12, 0.25, 0, 5);
+}
+.login-primary-button:hover {
+    -fx-background-color: linear-gradient(to right, #ff94a3, #ff408b);
+}
+.login-primary-button:pressed {
+    -fx-background-color: linear-gradient(to right, #ef2f78, #d91f67);
+}
+.login-hint {
+    -fx-font-size: 10px;
+    -fx-text-fill: #8f7381;
+}
+.login-error {
+    -fx-text-fill: #c0392b;
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+}
